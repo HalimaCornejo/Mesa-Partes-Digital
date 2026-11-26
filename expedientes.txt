@@ -1,1 +1,1 @@
-DNI,CODIGO,ASUNTO
+dni|nombre|codigo|asunto|fecha
