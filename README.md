@@ -43,4 +43,4 @@ Desde la raíz del repositorio:
 | Fecha  | DD/MM/AAAA, fecha real             |
 
 ## Autores
-Halima Cornejo y equipo.
+Halima Cornejo :)
